@@ -44,3 +44,14 @@ At the bottom of the interface, users can type a message into the input field an
 In addition to the main messaging interface, there is a search bar at the top of the interface. This allows users to search for specific messages within the conversation thread. This is currently limited to conversation threads, so at the current moment, users cannot search for contacts in their contacts list.
 
 ***
+
+# Groups
+Users now have the ability to form their own groups. This allows our users to come together as a community and be apart of groups they like.
+
+## Groups Creation
+By clicking the Top Most card on the groups page, you will be brought to a groups creation page. Here you can define all the basic information for your group you want to create.
+
+## Manage Group
+By clicking on one of your groups, it will bring you to the manage group page. Users have the ability to look at and view the groups they have created or are apart of. This page also allows users to add other users to the group by using their account Username.
+
+***
