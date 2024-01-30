@@ -12,6 +12,9 @@
       <a href="https://github.com/j-w-s/senior-capstone/wiki/Documentation-Changelog">Documentation Changelog</a>
     </li>
     <li>
+      <a href="https://github.com/j-w-s/senior-capstone/wiki/Features">Features</a>
+    </li>
+    <li>
       <a href="https://github.com/j-w-s/senior-capstone/wiki/References">References</a>
       <ul>
         <li><a href="https://github.com/j-w-s/senior-capstone/wiki/References#Libraries-and-Modules">Libraries and Modules</a></li>
@@ -28,9 +31,6 @@
           </ul>
         </li>
       </ul>
-    </li>
-    <li>
-      <a href="https://github.com/j-w-s/senior-capstone/wiki/Features">Features</a>
     </li>
  </ol>
 </details>
