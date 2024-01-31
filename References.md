@@ -68,7 +68,7 @@ Here, we're creating a subscription to the getUser service function and casting 
 
 Data imported or exported to Firestore using an interface conversion as well.
 
-`import { firestore } from "firebase-admin";
+import { firestore } from "firebase-admin";
 
 const converter = <T>() => ({
  toFirestore: (data: T) => data,
@@ -85,5 +85,5 @@ animals.get().then((querySnapshot) => {
  querySnapshot.forEach((doc) => {
     animalsData.push(doc.data());
  });
-});`
+});
 
