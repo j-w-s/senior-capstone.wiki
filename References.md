@@ -168,6 +168,8 @@ Observable: An Observable is a stream of events or information that arrives over
 
 BehaviorSubject: A BehaviorSubject is a special kind of subject/observable. The key difference between a BehaviorSubject and a regular Observable is that a BehaviorSubject requires an initial value and emits its current value to new subscribers. This makes it useful for storing the current state of data, such as user input, form fields, UI state, etc.
 
+***
+
 # Data Flow
 
 ### Firebase and Angular
@@ -181,7 +183,7 @@ When dealing with Firebase data in Angular, you typically use Observables to lis
 Services are the primary way by which data variables across different components, especially without reducing performance with unnecessary API calls. Import your service into your component, declare it as a private variable in your component's constructor, and reference the service's variable for cross-component tracking.
 
 Example
-
+```typescript
 import { Injectable } from '@angular/core';
 import { BehaviorSubject } from 'rxjs';
 
@@ -216,21 +218,21 @@ export class ExampleComponent implements OnInit {
    });
  }
 }
-
+```
 Note that we subscribe here to the observable selectedUser of the behavior subject user to get updates on our target.
 
 In Angular, lifecycle hooks are special methods that get called at specific points in the lifecycle of a component. When working with Observables, these hooks can be used to control when you subscribe and unsubscribe from them. These are crucial for handling data that is used to populate components; you need to make sure the data is there prior to rendering the component. Sometimes, this means that the initialization of your component is to be completed later in its lifecycle. Other times, it means that a new subscription must be made, pending changes to a variable bound to your component. Different lifecycle hooks are available to overcome this.
 
 Example with OnInIt
-
+```typescript
 ngOnInit(): void {
  this.userService.selectedUser$.subscribe((user: User) => {
    this.user = user;
  });
 }
-
+```
 Example with OnChanges
-
+```typescript
 ngOnChanges(changes: SimpleChanges): void {
  if (changes.user && !changes.user.firstChange) {
   this.userService.selectedUser$.subscribe((user: User) => {
@@ -238,36 +240,52 @@ ngOnChanges(changes: SimpleChanges): void {
   });
  }
 }
-
+```
 Example with AfterViewInIt
-
- ngAfterViewInit(): void {
+```typescript
+ngAfterViewInit(): void {
   this.subscription = this.userService.selectedUser$.subscribe((user: User) => {
     this.user = user;
   });
  }
-
+```
 ## Custom APIs
 
 In order to interact with the Firestore Cloud database from our web application, we have to create APIs. In order to re-use these APIs wherever they may be needed, we can wrap them inside Angular services. As mentioned before, services are crucial for sharing data across components.
 Fortunately, Firebase does a lot of the hard work for us -- we can wrap their APIs inside ours. Documentation for the full list of these can be found online; below are notable ones.
 Adding Data: Use the add method to create a new document in a collection.
+```typescript
 this.firestore.collection('collectionName', ref => ref.orderBy('fieldName')).add({ field1: 'value1', field2: 'value2' })
+```
 Reading Data: Use the valueChanges method to retrieve data from a collection or document.
+```typescript
 this.firestore.collection('collectionName').valueChanges();
 this.firestore.collection('collectionName').doc('documentId').valueChanges();
+```
 Updating Data: Use the update method to update data in a document.
+```typescript
 this.firestore.collection('collectionName').doc('documentId').update({ field1: 'newValue1', field2: 'newValue2' });
+```
 Deleting Data: Use the delete method to delete a document.
+```typescript
 this.firestore.collection('collectionName').doc('documentId').delete();
+```
 Listening for Changes: Use the snapshotChanges method to listen for real-time updates.
+```typescript
 this.firestore.collection('collectionName').snapshotChanges();
+```
 Querying Data: Use various query methods like where, limit, startAt, and endAt to filter and sort data.
+```typescript
 this.firestore.collection('collectionName', ref => ref.where('fieldName', '==', 'value').limit(1)).snapshotChanges();
+```
 Transactions: Use the runTransaction method to perform atomic operations.
+```typescript
 this.firestore.runTransaction(transaction => { /* transaction code */ });
+```
 Note that these methods return Observables. You can subscribe to these Observables to handle the data returned from Firestore.
+
 Animals Service Example
+```typescript
 // This function retrieves all animals from the 'Animal' collection in Firestore.
 // It returns an Observable of the Animal array.
 // Whenever the data changes in Firestore, the Observable emits a new value with the updated data.
@@ -313,7 +331,7 @@ selectAnimal(id: string): void {
      this.selectedAnimalSource.next(animal);
    });
 }
-
+```
 # Modular Design with Components
 
 ![image](https://github.com/j-w-s/senior-capstone/assets/69388380/c6424ab1-f293-410c-a71c-8c79e77a51aa)
