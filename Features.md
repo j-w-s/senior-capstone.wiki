@@ -45,6 +45,32 @@ In addition to the main messaging interface, there is a search bar at the top of
 
 ***
 
+# Explore
+
+Users have the ability to view pets that are up for adoption via the explore page. This allows users to easily find pets they may be interested in adopting.
+
+## Filtering
+
+The sidebar of the explore page is located on the left-hand side of the screen. This contains dropdown menus for filtering the viewable animal cards in the explore page. The menus currently include animal type, breed, and weight. The animal type filter is the only field currently functional. There is also a 'Clear Filters' button above these dropdown menus for clearing any filter settings previously selected.
+
+## Top Bar
+
+The top bar of the explore page is located above the animal cards. This bar includes Create and Search functionality. The 'Create' button is located to the left of the search bar. This button allows the user to create an animal card for a pet he/she is posting for adoption. The search bar to the right allows the user to search for specific animal cards. Once the user types a specification relating to an animal card, he/she can click the 'Search' button to carry out the search.
+
+## Bottom Bar
+
+The bottom bar of the explore page contains page number at the center. These numbers can be clicked by the user to navigate to a desired page. There are also arrow buttons at the left and right-hand side of the bar. When the left arrow button is clicked, the user will navigate to the previous page. If the right arrow button is clicked, the user will navigate to the next page. The arrow buttons are grayed-out when there is not another page to navigate to. The page numbers also reflect what page you are currently on and shift as you move pages.
+
+## Create
+
+As mentioned before, the 'Create' button allows the user to create a new animal card for a pet he/she is posting for adoption. When this button is clicked, a pop-up is displayed to the user. This pop-up contains many fields that the user can enter his/her pet's information into. These fields include animal ID, owner, animal type, animal breed, animal name, animal weight, animal sex, temperament, about, images, primary image, location, zip code, adoption status, date of birth, color, and vaccination status. The animal ID field generates a unique ID number for the animal to be posted. The animal weight, primary image, zip code, and adoption status fields have default values of 0. The date of birth field contains a calendar button to allow the user to select the date via a calendar. The vaccination status field contains a default value of false. At the bottom of the create pop-up, there is a 'Submit' button and a 'Close' button. Submit will post the animal card to the explore page. Close will close the create pop-up. If the user were to click 'Create' after clicking 'Close', the progress from the last creation will remain. The create pop-up also includes a scroll bar on the right-hand side for reaching the remaining fields and buttons.
+
+## Edit
+
+Every animal card contains a button labeled 'Edit' for editing the information of previously submitted posts. This button is apparent on every animal card at the moment whether the user posted the card or not. When the 'Edit' button is clicked on an animal card, the same pop-up from 'Create' will be displayed to the user. This time, all of the fields will be filled with the information contained in the animal card that was clicked. These fields can be edited, except the animal ID field, and submitted. Clicking 'Close' leaves the information the way it was before and closes the pop-up.
+
+***
+
 # Groups
 Users now have the ability to form their own groups. This allows our users to come together as a community and be apart of groups they like.
 
