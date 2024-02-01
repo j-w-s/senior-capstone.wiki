@@ -58,7 +58,7 @@ Suppose that any one user has several other files associated with him or her. If
 
 Using Interfaces Dynamically
 
-`his.userService.getUser('userId').subscribe((user: User) => {
+`this.userService.getUser('userId').subscribe((user: User) => {
  this.user = user;
 });`
 
