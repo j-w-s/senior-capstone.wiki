@@ -96,3 +96,21 @@ In the "Settings" menu there are "Profile" and "Account" side tabs. The "Profile
 
 ## Changing Information
 Under each field showing account information is a "Change" button. Users can type into a field and press the "Change" button to automatically change whatever field they typed in for their account. This automatically updates the users information in Firebase if applicable.
+
+***
+
+# Dashboard
+
+![image](https://github.com/j-w-s/senior-capstone/assets/69388380/ba21fc68-b4b8-4264-831b-70554b7d8d55)
+
+## Navigation Widgets
+
+The dashboard contains widgets for navigation to critical features of the site. Clicking on a widget will automatically re-direct the user.
+
+## Customization
+
+The dashboard is customizable and allows for the preview of components available in the application, including the scheduler.
+
+## Notifications Manager
+
+Users can easily view new notifications about posts, forums, and more.
