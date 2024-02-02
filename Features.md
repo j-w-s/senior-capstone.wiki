@@ -81,3 +81,12 @@ By clicking the Top Most card on the groups page, you will be brought to a group
 By clicking on one of your groups, it will bring you to the manage group page. Users have the ability to look at and view the groups they have created or are apart of. This page also allows users to add other users to the group by using their account Username.
 
 ***
+
+# Account Information
+Users can now see their account information from the "Settings" menu. They can also change their account information from the same page
+
+## Seeing Information
+In the "Settings" menu there are "Profile" and "Account" side tabs. The "Profile" tab shows the users profile picture, display name, and biography. The "Account" tab shows the users first name, last name, and email. The fields automatically populate if a user is logged in
+
+## Changing Information
+Under each field showing account information is a "Change" button. Users can type into a field and press the "Change" button to automatically change whatever field they typed in for their account. This automatically updates the users information in Firebase if applicable
