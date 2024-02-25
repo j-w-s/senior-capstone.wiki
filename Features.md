@@ -120,5 +120,5 @@ Users can easily view new notifications about posts, forums, and more.
 # Posting
 Threads can be created by a user through text inputs for a title, tags (which are each separated by a comma), and the proper content of the thread itself. Once finished a user submits the thread where it is then dynamically updated and added to the forum listing.
 
-#Threads
+# Threads
 The forum contains each thread separately, with each thread keep track of its own internal data and also containing references to the documents containing the data of every comment that has been posed to it.
