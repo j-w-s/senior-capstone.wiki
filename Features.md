@@ -98,7 +98,7 @@ In the "Settings" menu there are "Profile" and "Account" side tabs. The "Profile
 
 ## Changing Information
 Under each field showing account information is a "Change" button. Users can type into a field and press the "Change" button to automatically change whatever field they typed in for their account. This automatically updates the users information in Firebase if applicable.
-![Change Confirmation Modal](https://github.com/j-w-s/senior-capstone/blob/sprint-3/animal-web-app/src/assets/AccountSettingsPage.png)
+![Change Confirmation Modal](https://github.com/j-w-s/senior-capstone/blob/sprint-3/animal-web-app/src/assets/InformationChangeModal.png)
 
 ***
 
