@@ -90,14 +90,17 @@ By clicking on one of your groups, it will bring you to the manage group page. U
 
 # Account Information
 Users can now see their account information from the "Settings" menu. They can also change their account information from the same page.
+
 ![Account Information Screen](https://github.com/j-w-s/senior-capstone/blob/sprint-3/animal-web-app/src/assets/AccountSettingsPage.png)
 
 ## Seeing Information
-In the "Settings" menu there are "Profile" and "Account" side tabs. The "Profile" tab shows the users profile picture, display name, and biography. The "Account" tab shows the users first name, last name, and email. The fields automatically populate if a user is logged in.
+In the "Settings" menu there are "Profile" and "Account" side tabs. The "Profile" tab shows the users profile picture, display name, and biography. The "Account" tab shows the users first name, last name, and email. The fields automatically populate if a user is logged in. Zipcode was added in account information.
+
 ![Profile Information Screen](https://github.com/j-w-s/senior-capstone/blob/sprint-3/animal-web-app/src/assets/ProfileSettingsPage.png)
 
 ## Changing Information
-Under each field showing account information is a "Change" button. Users can type into a field and press the "Change" button to automatically change whatever field they typed in for their account. This automatically updates the users information in Firebase if applicable.
+Under each field showing account information is a "Change" button. Users can type into a field and press the "Change" button to change whatever field they typed in for their account. Pressing this then prompts the user with a modal asking for confirmation before changing the information. Clicking "Confirm" on the modal that pops up after clicking change automatically updates the users information in Firebase if applicable.
+
 ![Change Confirmation Modal](https://github.com/j-w-s/senior-capstone/blob/sprint-3/animal-web-app/src/assets/InformationChangeModal.png)
 
 ***
