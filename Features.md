@@ -177,3 +177,8 @@ Threads can be created by a user through text inputs for a title, tags (which ar
 
 # Threads
 The forum contains each thread separately, with each thread keep track of its own internal data and also containing references to the documents containing the data of every comment that has been posed to it.
+
+# Map
+![image](https://github.com/j-w-s/senior-capstone/assets/69388380/a4aa3419-69cb-4424-95a7-376802500ef2)
+
+Users may now access an interactive map containing local parks, organizations, and businesses for reference. Group leaders will be able to create one beacon per group, and by interacting with beacons on the map, users will be able to view relevant information and leave reviews.
