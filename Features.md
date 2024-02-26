@@ -22,6 +22,12 @@ Users may create new accounts for use on our platform via our registration porta
 
 ![image](https://github.com/j-w-s/senior-capstone/assets/69388380/947860cc-06e6-4250-be00-5a0383c9083d)
 
+Users may also upload their own profile picture, or choose one of the default ones
+
+![Register Profile Picture](https://github.com/j-w-s/senior-capstone/blob/sprint-3/animal-web-app/src/assets/RegisterProfilePicture.png)
+
+
+
 
 ***
 
@@ -84,7 +90,18 @@ By clicking the Top Most card on the groups page, you will be brought to a group
 ## Manage Group
 By clicking on one of your groups, it will bring you to the manage group page. Users have the ability to look at and view the groups they have created or are apart of. This page also allows users to add other users to the group by using their account Username.
 
-![Groups Selection Screen](https://github.com/j-w-s/senior-capstone/blob/sprint-1-rebuild/animal-web-app/src/assets/GroupsManagementPage.png)
+
+This screen allows for deleting a group, which will remove all users from the group and permanently delete it.
+Users can also be removed from the group, where it will then be removed from their groups page.
+![Group Selection Screen](https://github.com/j-w-s/senior-capstone/blob/sprint-3/animal-web-app/src/assets/GroupsDelete%26UserRemove.png)
+
+When deleting a group, a confirmation is needed from the user.
+The word 'delete' must be typed into the text field to confirm the deletion of the group.
+
+
+![Group Delete Confirmation](https://github.com/j-w-s/senior-capstone/blob/sprint-3/animal-web-app/src/assets/GroupDeleteConfirmation.png)
+
+
 
 ***
 
