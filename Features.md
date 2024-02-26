@@ -55,21 +55,25 @@ In addition to the main messaging interface, there is a search bar at the top of
 
 Users have the ability to view pets that are up for adoption via the explore page. This allows users to easily find pets they may be interested in adopting.
 
+
 ![explore-main](https://github.com/j-w-s/senior-capstone/assets/80844596/d9f9573b-8310-49a0-820b-9494347fdf72)
+
 
 ## Filtering
 
 The sidebar of the explore page is located on the left-hand side of the screen. This contains dropdown menus for filtering the viewable animal cards in the explore page. The menus currently include animal type, breed, and weight. The animal type filter is the only field currently functional. There is also a 'Clear Filters' button above these dropdown menus for clearing any filter settings previously selected.
 
+
 ![explore-sidebar](https://github.com/j-w-s/senior-capstone/assets/80844596/053e4100-179d-41e1-895a-757e4c449170)
+
 
 ## Top Bar
 
-The top bar of the explore page is located above the animal cards. This bar includes Create and Search functionality. The 'Create' button is located to the left of the search 
-![explore-main](https://github.com/j-w-s/senior-capstone/assets/80844596/35cf392d-0bf4-40b7-b100-ec053eba6158)
-bar. This button allows the user to create an animal card for a pet he/she is posting for adoption. The search bar to the right allows the user to search for specific animal cards. Once the user types a specification relating to an animal card, he/she can click the 'Search' button to carry out the search.
+The top bar of the explore page is located above the animal cards. This bar includes Create and Search functionality. The 'Create' button is located to the left of the search bar. This button allows the user to create an animal card for a pet he/she is posting for adoption. The search bar to the right allows the user to search for specific animal cards. Once the user types a specification relating to an animal card, he/she can click the 'Search' button to carry out the search.
+
 
 ![explore-topbar](https://github.com/j-w-s/senior-capstone/assets/80844596/8c688106-4467-4bfb-93e9-5a5ac8895962)
+
 
 ## Bottom Bar
 
@@ -79,19 +83,26 @@ The bottom bar of the explore page contains page number at the center. These num
 
 As mentioned before, the 'Create' button allows the user to create a new animal card for a pet he/she is posting for adoption. When this button is clicked, a pop-up is displayed to the user. This pop-up contains many fields that the user can enter his/her pet's information into. These fields include animal ID, owner, animal type, animal breed, animal name, animal weight, animal sex, temperament, about, images, primary image, location, zip code, adoption status, date of birth, color, and vaccination status. The animal ID field generates a unique ID number for the animal to be posted. The animal weight, primary image, zip code, and adoption status fields have default values of 0. The date of birth field contains a calendar button to allow the user to select the date via a calendar. The vaccination status field contains a default value of false. At the bottom of the create pop-up, there is a 'Submit' button and a 'Close' button. Submit will post the animal card to the explore page. Close will close the create pop-up. If the user were to click 'Create' after clicking 'Close', the progress from the last creation will remain. The create pop-up also includes a scroll bar on the right-hand side for reaching the remaining fields and buttons.
 
+
 ![explore-create-1](https://github.com/j-w-s/senior-capstone/assets/80844596/4399a727-96c9-48a4-a78b-745763ba334a)
 
+
 ![explore-create-2](https://github.com/j-w-s/senior-capstone/assets/80844596/9b9fee66-2e1f-42d7-b6e4-b7cc8d753a59)
+
 
 ## Kebab Menu
 
 Every animal card currently contains a kebab menu. When the menu is clicked, a dropdown menu displays with the option to click edit or delete. 
 
+
 ![explore-kebab-1](https://github.com/j-w-s/senior-capstone/assets/80844596/ba28e22c-2763-43b7-a9a5-9e24b94aa07b)
+
 
 When the edit button is clicked, the modal displaying the animalCreateForm pops up with the information of that animal card. These fields can be edited and submitted to the animal card. Clicking delete will remove the animal card from the explore page. Clicking off of the dropdown menu will close it.
 
+
 ![explore-edit](https://github.com/j-w-s/senior-capstone/assets/80844596/020ac60c-b302-4d74-81bb-535dd821bcce)
+
 
 ***
 
