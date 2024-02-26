@@ -2,8 +2,19 @@
 
 ***
 
-# User  Authorization
-People may now register accounts with us or log into their existing ones via our login portal. Upon authorization, they may access the platform and begin exploring.
+# User Authorization
+
+Authorization guard is a security feature that checks a user's role before granting access to certain parts of the website. This ensures that only authorized users can access restricted areas of the application.
+
+## User Roles
+
+Authorization guard is a security feature that checks a user's role before granting access to certain parts of the website. Our authorization guard has been updated to handle user roles and permissions appropriately. People will be granted access to parts of the website based on these roles.
+
+## Unauthorized Redirection
+
+![image](https://github.com/j-w-s/senior-capstone/assets/69388380/4f1bc340-3f22-46ef-b3dd-0e776058f56f)
+
+In cases where a user attempts to access a part of the website without the necessary permissions, the application implements a redirection mechanism. If a user without the appropriate role tries to access a restricted area, they are automatically redirected to a specified route, such as the login page or a custom error page. This redirection is handled by the authorization guard, ensuring that unauthorized access attempts are thwarted and users are guided to appropriate areas of the application.
 
 ***
 
@@ -13,7 +24,13 @@ We offer a secure and straightforward way for users to access their accounts via
 ![Screenshot 2024-01-23 at 00-57-48 Animal Adopt](https://github.com/j-w-s/senior-capstone/assets/69388380/b4a35a06-7ff7-4892-9c4f-0857167663a7)
 
 ## Forgot Password 
-Currently, this is only a pop-up modal.
+![Screenshot (395)](https://github.com/j-w-s/senior-capstone/assets/69388380/89ecdae4-4872-44fd-914e-5eea3294cd7f)
+
+Users may request to change the password associated with their account by using our "Forget Password?" modal. After submitting the form, an email will be sent to them with steps to reset their password.
+
+## User Sign-Out
+
+Users are now able to sign out of and log into other accounts.
 
 ***
 
@@ -187,3 +204,5 @@ The forum contains each thread separately, with each thread keep track of its ow
 ![image](https://github.com/j-w-s/senior-capstone/assets/69388380/a4aa3419-69cb-4424-95a7-376802500ef2)
 
 Users may now access an interactive map containing local parks, organizations, and businesses for reference. Group leaders will be able to create one beacon per group, and by interacting with beacons on the map, users will be able to view relevant information and leave reviews.
+
+***
