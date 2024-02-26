@@ -120,6 +120,9 @@ Under each field showing account information is a "Change" button. Users can typ
 
 ![Change Confirmation Modal](https://github.com/j-w-s/senior-capstone/blob/sprint-3/animal-web-app/src/assets/InformationChangeModal.png)
 
+# Notifications
+User now have a notifications side bar on the dashboard. This sidebar will show the user the most recent message received and who sent it when accessing the dashboard. The sidebar will also show the content and sender of any new messages received while the user was on the website. The sender and content are displayed on a carousel within the sidebar. This allows the user to scroll through their notifications on the sidebar. Currently only worked for messages but plan on making it work for posts as well.
+
 ***
 
 # Dashboard
