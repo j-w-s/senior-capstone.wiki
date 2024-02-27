@@ -73,7 +73,7 @@ In addition to the main messaging interface, there is a search bar at the top of
 Users have the ability to view pets that are up for adoption via the explore page. This allows users to easily find pets they may be interested in adopting.
 
 
-![explore-main](https://github.com/j-w-s/senior-capstone/assets/80844596/d9f9573b-8310-49a0-820b-9494347fdf72)
+![explore-main](https://github.com/j-w-s/senior-capstone/assets/80844596/9084a13b-ac19-4143-8f4a-f2a6c2fecdfe)
 
 
 ## Filtering
