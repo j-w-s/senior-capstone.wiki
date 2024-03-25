@@ -144,7 +144,6 @@ By clicking on one of your groups, it will bring you to the manage group page. U
 
 
 This screen allows for deleting a group, which will remove all users from the group and permanently delete it.
-![Group Selection Screen](https://github.com/j-w-s/senior-capstone/blob/sprint-3/animal-web-app/src/assets/GroupsDelete%26UserRemove.png)
 
 When deleting a group, a confirmation is needed from the user.
 The word 'delete' must be typed into the text field to confirm the deletion of the group.
