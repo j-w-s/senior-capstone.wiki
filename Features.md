@@ -216,6 +216,8 @@ The forum contains each thread separately, with each thread keep track of its ow
 ### Commenting
 As is typical of various online forums, users may interact with each other on these threads via comments.
 
+## Editing Threads and Comments
+Threads and comments can be edited by the user that had created said thread or comment only as the edit button will only appear for posts that are the same user id as the poster. Once edited, the changes are then made to the chosen item in the database however it does require a manually reloading of the page to properly show these changes.
 ***
 
 # Map
