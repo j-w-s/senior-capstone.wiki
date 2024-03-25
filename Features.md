@@ -78,7 +78,7 @@ Users have the ability to view pets that are up for adoption via the explore pag
 
 ## Filtering
 
-The sidebar of the explore page is located on the left-hand side of the screen. This contains dropdown menus for filtering the viewable animal cards in the explore page. The menus currently include animal type, breed, and weight. The animal type filter is the only field currently functional. There is also a 'Clear Filters' button above these dropdown menus for clearing any filter settings previously selected.
+The sidebar of the explore page is located on the left-hand side of the screen. This contains dropdown menus for filtering the viewable animal cards in the explore page. The menus currently include animal type and breed. They both work, but currently not together at this time. There is also a 'Clear Filters' button below these dropdown menus for clearing any filter settings previously selected.
 
 
 ![exploreDropdowns](https://github.com/j-w-s/senior-capstone/blob/sprint-4/animal-web-app/src/assets/exploreDropdowns.png)
