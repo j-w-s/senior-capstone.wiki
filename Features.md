@@ -124,21 +124,21 @@ When the edit button is clicked, the modal displaying the animalCreateForm pops 
 ***
 
 # Groups
-Users now have the ability to form their own groups. This allows our users to come together as a community and be apart of groups they like.
+Users have the ability to form their own groups, and be apart of other groups. This allows our users to come together as a community and be apart of groups they like. 
+There are several aspect to groups in our website, allowing a streamlined Group Creation process, Group Management Process, and Permissions Editing.
 
 ![Groups Selection Screen](https://github.com/j-w-s/senior-capstone/blob/sprint-1-rebuild/animal-web-app/src/assets/GroupsSelectionPage.png)
 
 ## Groups Creation
-By clicking the Top Most card on the groups page, you will be brought to a groups creation page. Here you can define all the basic information for your group you want to create.
+By clicking the Top Most card on the groups page, you will be brought to a groups creation page. Here you can define all the basic information for your group you want to create. By default, each group created is given a default image for the group image. This image cannot currently be updated, but will be offered in the future.
 
 ![Groups Creation Screen](https://github.com/j-w-s/senior-capstone/blob/sprint-1-rebuild/animal-web-app/src/assets/GroupsCreationPage.png)
 
 ## Manage Group
-By clicking on one of your groups, it will bring you to the manage group page. Users have the ability to look at and view the groups they have created or are apart of. This page also allows users to add other users to the group by using their account Username.
+By clicking on one of your groups, it will bring you to the manage group page. Users have the ability to look at and view the groups they have created or are apart of. This page also allows users to add or remove other users to the group by using their account Username. This page is the central point for all group data. The updating of Group Information can be done here, such as updating the: Group Name, Group Description, and Group Location.
 
 
 This screen allows for deleting a group, which will remove all users from the group and permanently delete it.
-Users can also be removed from the group, where it will then be removed from their groups page.
 ![Group Selection Screen](https://github.com/j-w-s/senior-capstone/blob/sprint-3/animal-web-app/src/assets/GroupsDelete%26UserRemove.png)
 
 When deleting a group, a confirmation is needed from the user.
