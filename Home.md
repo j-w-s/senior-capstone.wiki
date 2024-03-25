@@ -2,4 +2,5 @@
 
 ---
 
-![Screenshot 2024-01-23 at 00-45-49 Animal Adopt](https://github.com/j-w-s/senior-capstone/assets/69388380/41a53091-416e-4862-bdb2-93a84cf9cd69)
+
+![Screenshot 2024-03-25 at 07-24-53 Animal Adopt](https://github.com/j-w-s/senior-capstone/assets/69388380/c4c255b2-035a-4302-a92c-a87b9baaee7c)
