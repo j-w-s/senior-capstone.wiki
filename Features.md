@@ -154,7 +154,7 @@ The word 'delete' must be typed into the text field to confirm the deletion of t
 # Account Information
 Users can now see their account information from the "Settings" menu. They can also change their account information from the same page.
 
-![Profile Information Screen](https://github.com/j-w-s/senior-capstone/blob/sprint-3/animal-web-app/src/assets/ProfileSettingsPage.png)
+![Profile Information Screen](https://github.com/j-w-s/senior-capstone/blob/sprint-4/animal-web-app/src/assets/newProfileSettings.png)
 
 ## Seeing Information
 In the "Settings" menu there are "Profile" and "Account" side tabs. The "Profile" tab shows the users profile picture, display name, and biography. The "Account" tab shows the users first name, last name, and email. The fields automatically populate if a user is logged in. Zipcode was added in account information.
