@@ -148,6 +148,13 @@ The word 'delete' must be typed into the text field to confirm the deletion of t
 ![Group Delete Confirmation](https://github.com/j-w-s/senior-capstone/blob/sprint-3/animal-web-app/src/assets/GroupDeleteConfirmation.png)
 
 
+## Groups Permissions
+This page is where the permissions for each user is the group is displayed and can be updated. By default, the Owner(person who created the group) has all permissions and can do anything to the group. Other members, by default, are given no permissions when being added to a group. The Owner or someone with permission to edit permissions, will be able to set the permissions for each user. The current permissions that exist for a group are:
+- addUserPerm
+- removeUserPerm
+- editInfoPerm
+- deleteGroupPerm
+- updatePermsPerm
 
 ***
 
