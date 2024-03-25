@@ -209,3 +209,9 @@ As is typical of various online forums, users may interact with each other on th
 Users may now access an interactive map containing local parks, organizations, and businesses for reference. Group leaders will be able to create one beacon per group, and by interacting with beacons on the map, users will be able to view relevant information and leave reviews.
 
 ***
+
+# Scheduler
+
+TBA
+
+***
