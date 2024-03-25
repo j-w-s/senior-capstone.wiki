@@ -159,7 +159,7 @@ Users can now see their account information from the "Settings" menu. They can a
 ## Seeing Information
 In the "Settings" menu there are "Profile" and "Account" side tabs. The "Profile" tab shows the users profile picture, display name, and biography. The "Account" tab shows the users first name, last name, and email. The fields automatically populate if a user is logged in. Zipcode was added in account information.
 
-![Account Information Screen](https://github.com/j-w-s/senior-capstone/blob/sprint-3/animal-web-app/src/assets/AccountSettingsPage.png)
+![Account Information Screen](https://github.com/j-w-s/senior-capstone/blob/sprint-4/animal-web-app/src/assets/newAccountSettings.png)
 
 ## Changing Information
 Under each field showing account information is a "Change" button. Users can type into a field and press the "Change" button to change whatever field they typed in for their account. Pressing this then prompts the user with a modal asking for confirmation before changing the information. Clicking "Confirm" on the modal that pops up after clicking change automatically updates the users information in Firebase if applicable.
