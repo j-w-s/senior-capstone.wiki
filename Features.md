@@ -115,7 +115,7 @@ Every animal card currently contains a kebab menu. When the menu is clicked, a d
 ![explore-kebab-1](https://github.com/j-w-s/senior-capstone/assets/80844596/ba28e22c-2763-43b7-a9a5-9e24b94aa07b)
 
 
-When the edit button is clicked, the modal displaying the animalCreateForm pops up with the information of that animal card. These fields can be edited and submitted to the animal card. Clicking delete will remove the animal card from the explore page. Clicking off of the dropdown menu will close it.
+When the edit button is clicked, the modal displaying the animalCreateForm pops up with the information of that animal card. These fields can be edited and submitted to the animal card. Clicking delete will remove the animal card from the explore page. Clicking off of the dropdown menu will close it. Errors currently persist regarding edit and delete that must be addressed in the future.
 
 
 ![explore-edit](https://github.com/j-w-s/senior-capstone/assets/80844596/020ac60c-b302-4d74-81bb-535dd821bcce)
