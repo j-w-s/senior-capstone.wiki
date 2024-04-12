@@ -105,10 +105,13 @@ The bottom bar of the explore page contains page number at the center. These num
 As mentioned before, the 'Create' button allows the user to create a new animal card for a pet he/she is posting for adoption. When this button is clicked, a pop-up is displayed to the user. This pop-up contains many fields that the user can enter his/her pet's information into. These fields include animal ID, owner, animal type, animal breed, animal name, animal weight, animal sex, temperament, about, images, primary image, location, zip code, adoption status, date of birth, color, and vaccination status. The animal ID field generates a unique ID number for the animal to be posted. The animal weight, zip code, and adoption status fields have default values of 0. The primary image for the animal can be edited by uploading and image of the user's choice from their own file system. The date of birth field contains a calendar button to allow the user to select the date via a calendar. The vaccination status field contains a default value of false. At the bottom of the create pop-up, there is an 'Add Animal' button and a 'Cancel' button. Add Animal will post the animal card to the explore page so long as all of the form fields are properly filled. Otherwise, Add Animal will be greyed out and unavailable to the user. Cancel will close the create pop-up. If the user were to click 'Create' after clicking 'Cancel', the progress from the last creation will remain. The create pop-up also includes a scroll bar on the right-hand side for reaching the remaining fields and buttons.
 
 
-![explore-create-1](https://github.com/j-w-s/senior-capstone/assets/80844596/4399a727-96c9-48a4-a78b-745763ba334a)
+![explorecreate-1](https://github.com/j-w-s/senior-capstone/assets/80844596/27a151a2-42f9-4997-bb03-4aa1dc0cf86c)
 
 
-![explore-create-2](https://github.com/j-w-s/senior-capstone/assets/80844596/75afc0b6-32bf-425f-9264-c0c1ec10af4d)
+![explorecreate-2](https://github.com/j-w-s/senior-capstone/assets/80844596/0e86cc3a-395d-42a9-be1d-c5b3eeaa5192)
+
+
+![explorecreate-3](https://github.com/j-w-s/senior-capstone/assets/80844596/4c24f31c-8247-4da8-8e42-35f445242e11)
 
 
 ## Kebab Menu
