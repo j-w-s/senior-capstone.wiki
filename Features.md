@@ -89,7 +89,7 @@ The sidebar of the explore page is located on the left-hand side of the screen. 
 To add interactivity to the page, upon clicking a pet posting the user will see a modal like the one below filled with the important information needed for potential pet owners to know if the posted pet is right for them.
 
 
-![exploreDropdowns](https://github.com/j-w-s/senior-capstone/blob/sprint-4/animal-web-app/src/assets/petModalExample.png)
+![petModalExample](https://github.com/j-w-s/senior-capstone/blob/sprint-4/animal-web-app/src/assets/petModalExample.png)
  
 
 ## Top Bar
