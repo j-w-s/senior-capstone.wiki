@@ -138,13 +138,13 @@ There are several aspect to groups in our website, allowing a streamlined Group 
 ![Groups Selection Screen](https://github.com/j-w-s/senior-capstone/blob/sprint-4/animal-web-app/src/assets/GroupSelectionScreen.png)
 
 ## Groups Creation
-By clicking the Top Most card on the groups page, you will be brought to a groups creation page. Here you can define all the basic information for your group you want to create. By default, each group created is given a default image for the group image. This image cannot currently be updated, but will be offered in the future.
+By clicking the Top Most card on the groups page, you will be brought to a groups creation page. Here you can define all the basic information for your group you want to create. When creating the group, you are prompted to select or upload an image. There are a few pre-defined images you may use, or you can use your very own!
 
 ![Groups Creation Screen](https://github.com/j-w-s/senior-capstone/blob/sprint-4/animal-web-app/src/assets/GroupCreationScreen.png)
 
 
 ## Manage Group
-By clicking on one of your groups, it will bring you to the manage group page. Users have the ability to look at and view the groups they have created or are apart of. This page also allows users to add or remove other users to the group by using their account Username. This page is the central point for all group data. The updating of Group Information can be done here, such as updating the: Group Name, Group Description, and Group Location.
+By clicking on one of your groups, it will bring you to the manage group page. Users have the ability to look at and view the groups they have created or are apart of. This page also allows users to add or remove other users to the group by using their account Username. This page is the central point for all group data. The updating of Group Information can be done here, such as updating the: Group Name, Group Description, and Group Location. The group image can also be changed here, by uploading your own image. We store the image securely and instantly update your groups image!
 
 
 ![Group Management Screen](https://github.com/j-w-s/senior-capstone/blob/sprint-4/animal-web-app/src/assets/GroupManagementScreen.png)
@@ -167,6 +167,9 @@ This page is where the permissions for each user is the group is displayed and c
 - editInfoPerm
 - deleteGroupPerm
 - updatePermsPerm
+- isOwner
+
+The isOwner permission defines the owner for the group. Only one person can have the isOwner permission at a time, due to a checking mechanism put in place. When obtaining the isOwner permission, the group is then added to the users ownedGroups. This allows the user to interact and work with the group across the website.
 
 
 ![Group Permissions Screen](https://github.com/j-w-s/senior-capstone/blob/sprint-4/animal-web-app/src/assets/GroupPermissionsScreen.png)
