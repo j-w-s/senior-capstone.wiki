@@ -240,6 +240,8 @@ Users may now access an interactive map containing local parks, organizations, a
 
 # Scheduler
 
-TBA
+![image](https://github.com/j-w-s/senior-capstone/assets/69388380/231f1d5b-0ebc-403a-a419-d29c041ddf82)
+
+Users may schedule and manage appointments for various activities on the site via the scheduler's Calendar and Appointments tab. Clicking on 'Show Appointments' spawns a modal box with information regarding the appointments for that date.
 
 ***
