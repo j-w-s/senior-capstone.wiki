@@ -84,6 +84,14 @@ The sidebar of the explore page is located on the left-hand side of the screen. 
 ![exploreDropdowns](https://github.com/j-w-s/senior-capstone/blob/sprint-4/animal-web-app/src/assets/exploreDropdowns.png)
 
 
+## Pet Information Modal
+
+To add interactivity to the page, upon clicking a pet posting the user will see a modal like the one below filled with the important information needed for potential pet owners to know if the posted pet is right for them.
+
+
+![exploreDropdowns](https://github.com/j-w-s/senior-capstone/blob/sprint-4/animal-web-app/src/assets/petModalExample.png)
+ 
+
 ## Top Bar
 
 The top bar of the explore page is located above the animal cards. This bar includes Create and Search functionality. The 'Create' button is located to the left of the search bar. This button allows the user to create an animal card for a pet he/she is posting for adoption. The search bar to the right allows the user to search for specific animal cards. Once the user types a specification relating to an animal card, he/she can click the 'Search' button to carry out the search.
