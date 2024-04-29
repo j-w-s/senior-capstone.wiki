@@ -118,16 +118,16 @@ At the bottom of the create pop-up, there is an 'Add Animal' button and a 'Cance
 
 ## Kebab Menu
 
-Every animal card currently contains a kebab menu. When the menu is clicked, a dropdown menu displays with the option to click edit or delete. 
+Every animal card currently contains a kebab menu. When the kebab button is clicked, a dropdown menu displays with the option to click 'Edit' or 'Delete'. 
 
 
 ![explore-kebab](https://github.com/j-w-s/senior-capstone/assets/80844596/f17fecf3-69e2-457f-89cf-60f2bfd6810d)
 
 
-When the edit button is clicked, the modal displaying the animalCreateForm pops up with the information of that animal card. These fields can be edited and submitted to the animal card. Clicking delete will remove the animal card from the explore page. Clicking off of the dropdown menu will close it. Errors currently persist regarding edit and delete that must be addressed in the future.
+When the 'Edit' button on the kebab menu is clicked, the modal displaying the animalCreateForm pops up with the information of that animal card. These fields can be edited and submitted to the animal card when the 'Update' button is clicked. Clicking the 'Cancel' button in the editing menu will cancel changes made to the post. Clicking the 'Delete' button in the kebab menu will remove the animal card from the explore page. Clicking the kebab button of the dropdown menu again will close it. Errors currently persist regarding edit that must be addressed in the future.
 
 
-![explore-edit](https://github.com/j-w-s/senior-capstone/assets/80844596/020ac60c-b302-4d74-81bb-535dd821bcce)
+![exploreedit](https://github.com/j-w-s/senior-capstone/assets/80844596/caac7c9f-32c7-4ea7-b4e8-3fcc7bf77fc2)
 
 
 ***
