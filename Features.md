@@ -173,6 +173,40 @@ The isOwner permission defines the owner for the group. Only one person can have
 
 ![Group Permissions Screen](https://github.com/j-w-s/senior-capstone/blob/sprint-4/animal-web-app/src/assets/GroupPermissionsScreen.png)
 
+***
+
+# Document Template Creation
+There is a choice to create document templates for groups you own and for your account to send to people. The idea is 'create once, use many'. When going to the Creation page for Templates, you choose to go to the page to create a template for a group or individual.
+
+![DocumentTemplateMainPage](https://github.com/j-w-s/senior-capstone/blob/sprint-5/animal-web-app/src/assets/createTemplateMainPage.png)
+
+## Document Template For Groups
+You can create and send templates for groups that you own. All templates that your owned groups own will be showed on the left side of the page. On the right side of the page, you can create a new document template for a group. You must choose which one of your owned groups you want to make the template for when you create the template. There can be any number of fields in a template, as there is no limit. 
+
+![DocumentTemplateGroupPage](https://github.com/j-w-s/senior-capstone/blob/sprint-5/animal-web-app/src/assets/groupTemplateCreationPage.png)
+
+## Document Template For Individuals
+You can create and send templates from one user to another user as well. This will help with those one on one interactions and adoption processes, where you would like the person adopting to provide information. These templates are tied to the actual account the user is logged into. These templates follow the same 'create once, use many' to allow users to send out the same template multiple times to save time recreating the same template. This page is the same as the groups template creation page, but doesn't require you to choose a group, since the templates on this page are created for individuals.
+
+![DocumentTemplateUserPage](https://github.com/j-w-s/senior-capstone/blob/sprint-5/animal-web-app/src/assets/userTemplateCreationPage.png)
+
+## View and Send Document Templates
+You have the ability to review and send these templates to other users, either sending it from a group template or individual. You can see all of the input field types for the template to determine what information is being requested. The template data is shown at the top of the page and goes down as necessary. The Users who has been sent the template show up at the bottom. Here we can send the template to different users and see their status on the template. The user's name, username, and status are updated to the template creator to let them know if a document was submitted. Once the user who received the template submits a document, a button appears for the original creator to let them view the information.
+
+![DocumentViewTemplatePage](https://github.com/j-w-s/senior-capstone/blob/sprint-5/animal-web-app/src/assets/viewDocumentTemplate.png)
+
+***
+
+# Document Editing and Submitting
+Users are given the ability to receive document templates and fill them out to submit back as documents. The user is able to see the templates that they have received from other users and groups on their Document Editor Page. This page also shows the documents currently being worked on by the user as well as the submitted documents that they have sent to the original senders of the templates. When a new template is sent to the user, then the user will see it in the Recieved Templates section, where the user can click the button and a document will be generated from the template. The document can now be edited by the user, saved, and submitted. Once submitted, the document can no longer be edited by either the creator or sender.
+
+![DocumentEditorMainPage](https://github.com/j-w-s/senior-capstone/blob/sprint-5/animal-web-app/src/assets/documentEditorPage.png)
+
+## Document Editing
+Documents are edited by opening and viewing them. With a document open, you can fill out the information as requested by the template creator. The user has the options to save the template and come back later to finish it, as well as the option to submit the document to the orginal sender of the template used to create the document.
+
+![DocumentEditorEditPage](https://github.com/j-w-s/senior-capstone/blob/sprint-5/animal-web-app/src/assets/editDocumentPage.png)
+
 
 ***
 
