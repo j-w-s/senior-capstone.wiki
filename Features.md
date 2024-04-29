@@ -73,7 +73,7 @@ In addition to the main messaging interface, there is a search bar at the top of
 Users have the ability to view pets that are up for adoption via the explore page. This allows users to easily find pets they may be interested in adopting.
 
 
-![explore-1](https://github.com/j-w-s/senior-capstone/assets/80844596/b0dc2754-58fd-40e2-8b27-7fd21c118d40)
+![explore-1](https://github.com/j-w-s/senior-capstone/assets/80844596/19558c9d-877d-4b50-9bc9-02d2c8c64319)
 
 
 ## Filtering
@@ -89,7 +89,7 @@ The sidebar of the explore page is located on the left-hand side of the screen. 
 To add interactivity to the page, upon clicking a pet posting the user will see a modal like the one below filled with the important information needed for potential pet owners to know if the posted pet is right for them. This was changed to be a "More Info" button in the bottom right corner of the pet posting. This was done for clarity and to fix an issue with the modal popping up when clicking the kebab to edit or delete a post. 
 
 
-![petModalExample](https://github.com/j-w-s/senior-capstone/blob/sprint-5/animal-web-app/src/assets/petModalExample.png)
+![explore-more info](https://github.com/j-w-s/senior-capstone/assets/80844596/6f4ccb4c-8b24-49db-bc8c-ade50bfacb46)
  
 
 ## Top Bar
@@ -102,16 +102,18 @@ The bottom bar of the explore page contains page number at the center. These num
 
 ## Create
 
-As mentioned before, the 'Create' button allows the user to create a new animal card for a pet he/she is posting for adoption. When this button is clicked, a pop-up is displayed to the user. This pop-up contains many fields that the user can enter his/her pet's information into. These fields include animal ID, owner, animal type, animal breed, animal name, animal weight, animal sex, temperament, about, images, primary image, location, zip code, adoption status, date of birth, color, and vaccination status. The animal ID field generates a unique ID number for the animal to be posted. The animal weight, zip code, and adoption status fields have default values of 0. The primary image for the animal can be edited by uploading and image of the user's choice from their own file system. The date of birth field contains a calendar button to allow the user to select the date via a calendar. The vaccination status field contains a default value of false. At the bottom of the create pop-up, there is an 'Add Animal' button and a 'Cancel' button. Add Animal will post the animal card to the explore page so long as all of the form fields are properly filled. Otherwise, Add Animal will be greyed out and unavailable to the user. Cancel will close the create pop-up. If the user were to click 'Create' after clicking 'Cancel', the progress from the last creation will remain. The create pop-up also includes a scroll bar on the right-hand side for reaching the remaining fields and buttons.
+As mentioned before, the 'Create' button allows the user to create a new animal card for a pet he/she is posting for adoption. When this button is clicked, a pop-up is displayed to the user. This pop-up contains many fields that the user can enter his/her pet's information into. These fields include animal name, owner name, animal type, animal breed, color, animal weight, animal sex, temperament, about, primary image, location, zip code, adoption status, date of birth, and vaccination status. The animal weight, zip code, and adoption status fields have default values of 0. The animal sex field has a male and female button selection. The primary image for the animal can be edited by uploading an image of the user's choice from their own file system. The date of birth field contains a calendar button to allow the user to select the date via a calendar. The vaccination status field contains a default value of false.
 
 
-![explorecreate-1](https://github.com/j-w-s/senior-capstone/assets/80844596/27a151a2-42f9-4997-bb03-4aa1dc0cf86c)
+![explorecreate-1](https://github.com/j-w-s/senior-capstone/assets/80844596/2ad7f0cf-73c0-4ad7-a808-9f59c9c2795c)
+
+![explorecreate-2](https://github.com/j-w-s/senior-capstone/assets/80844596/095c24f8-fb53-49e6-9380-79bfe3108623)
 
 
-![explorecreate-2](https://github.com/j-w-s/senior-capstone/assets/80844596/0e86cc3a-395d-42a9-be1d-c5b3eeaa5192)
+At the bottom of the create pop-up, there is an 'Add Animal' button and a 'Cancel' button. Add Animal will post the animal card to the explore page so long as all of the form fields are properly filled. Otherwise, Add Animal will be greyed out and unavailable to the user. Cancel will close the create pop-up. If the user were to click 'Create' after clicking 'Cancel', the progress from the last creation will remain. The create pop-up also includes a scroll bar on the right-hand side for reaching the remaining fields and buttons.
 
 
-![explorecreate-3](https://github.com/j-w-s/senior-capstone/assets/80844596/4c24f31c-8247-4da8-8e42-35f445242e11)
+![explorecreate-3](https://github.com/j-w-s/senior-capstone/assets/80844596/e080a20d-8864-4a6f-8aff-dcad1619ed21)
 
 
 ## Kebab Menu
@@ -119,7 +121,7 @@ As mentioned before, the 'Create' button allows the user to create a new animal 
 Every animal card currently contains a kebab menu. When the menu is clicked, a dropdown menu displays with the option to click edit or delete. 
 
 
-![explore-kebab-1](https://github.com/j-w-s/senior-capstone/assets/80844596/ba28e22c-2763-43b7-a9a5-9e24b94aa07b)
+![explore-kebab](https://github.com/j-w-s/senior-capstone/assets/80844596/f17fecf3-69e2-457f-89cf-60f2bfd6810d)
 
 
 When the edit button is clicked, the modal displaying the animalCreateForm pops up with the information of that animal card. These fields can be edited and submitted to the animal card. Clicking delete will remove the animal card from the explore page. Clicking off of the dropdown menu will close it. Errors currently persist regarding edit and delete that must be addressed in the future.
