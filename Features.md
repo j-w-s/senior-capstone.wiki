@@ -118,7 +118,7 @@ At the bottom of the create pop-up, there is an 'Add Animal' button and a 'Cance
 
 ## Kebab Menu
 
-Every animal card currently contains a kebab menu. When the kebab button is clicked, a dropdown menu displays with the option to click 'Edit' or 'Delete'. 
+Every animal card currently contains a kebab menu. This menu is greyed-out unless the user that made the post is currently signed-in. When the kebab button is clicked, a dropdown menu for the selected post displays with the option to click 'Edit' or 'Delete'. 
 
 
 ![explore-kebab](https://github.com/j-w-s/senior-capstone/assets/80844596/f17fecf3-69e2-457f-89cf-60f2bfd6810d)
