@@ -86,7 +86,7 @@ The sidebar of the explore page is located on the left-hand side of the screen. 
 
 ## Pet Information Modal
 
-To add interactivity to the page, upon clicking a pet posting the user will see a modal like the one below filled with the important information needed for potential pet owners to know if the posted pet is right for them. This was changed to be a "More Info" button in the bottom right corner of the pet posting. This was done for clarity and to fix an issue with the modal popping up when clicking the kebab to edit or delete a post. 
+To add interactivity to the page, upon clicking a pet posting the user will see a modal like the one below filled with the important information needed for potential pet owners to know if the posted pet is right for them. This was changed to be a "More Info" button in the bottom right corner of the pet posting. This was done for clarity and to fix an issue with the modal popping up when clicking the kebab to edit or delete a post. Users can also click the 'Interested? Notify Owner' button to notify the owner of the post that he/she is interested in the animal.
 
 
 ![explore-more info](https://github.com/j-w-s/senior-capstone/assets/80844596/6f4ccb4c-8b24-49db-bc8c-ade50bfacb46)
